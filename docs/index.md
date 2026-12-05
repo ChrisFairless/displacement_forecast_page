@@ -7,6 +7,9 @@ This will grow up to be an informative greeting one day.
 
 | Forecast Time                                             |   Number of Named Storms | Storms                                               |   Number Affecting People |   Number Displacing People |
 |-----------------------------------------------------------|--------------------------|------------------------------------------------------|---------------------------|----------------------------|
+| [2026-12-05 12:00 UTC](20261205120000/report/report.html) |                        2 | BERTRAND, XAVIER                                     |                         2 |                          2 |
+| [2026-12-05 00:00 UTC](20261205000000/report/report.html) |                        2 | BERTRAND, XAVIER                                     |                         2 |                          2 |
+| [2026-12-04 12:00 UTC](20261204120000/report/report.html) |                        2 | BERTRAND, XAVIER                                     |                         2 |                          2 |
 | [2026-12-04 00:00 UTC](20261204000000/report/report.html) |                        2 | BERTRAND, XAVIER                                     |                         2 |                          2 |
 | [2026-11-24 12:00 UTC](20261124120000/report/report.html) |                        1 | XAVIER                                               |                         1 |                          1 |
 | [2026-11-24 00:00 UTC](20261124000000/report/report.html) |                        1 | XAVIER                                               |                         0 |                          0 |
