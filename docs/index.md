@@ -7,6 +7,9 @@ This will grow up to be an informative greeting one day.
 
 | Forecast Time                                             |   Number of Named Storms | Storms                                               |   Number Affecting People |   Number Displacing People |
 |-----------------------------------------------------------|--------------------------|------------------------------------------------------|---------------------------|----------------------------|
+| [2026-12-09 00:00 UTC](20261209000000/report/report.html) |                        2 | BERTRAND, KAANI                                      |                         0 |                          0 |
+| [2026-12-08 12:00 UTC](20261208120000/report/report.html) |                        1 | BERTRAND                                             |                         0 |                          0 |
+| [2026-12-07 12:00 UTC](20261207120000/report/report.html) |                        1 | BERTRAND                                             |                         1 |                          1 |
 | [2026-12-07 00:00 UTC](20261207000000/report/report.html) |                        1 | BERTRAND                                             |                         1 |                          1 |
 | [2026-12-06 12:00 UTC](20261206120000/report/report.html) |                        1 | BERTRAND                                             |                         1 |                          1 |
 | [2026-12-06 00:00 UTC](20261206000000/report/report.html) |                        1 | BERTRAND                                             |                         1 |                          1 |
