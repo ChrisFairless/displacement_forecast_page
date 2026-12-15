@@ -7,6 +7,14 @@ This will grow up to be an informative greeting one day.
 
 | Forecast Time                                             |   Number of Named Storms | Storms                                               |   Number Affecting People |   Number Displacing People |
 |-----------------------------------------------------------|--------------------------|------------------------------------------------------|---------------------------|----------------------------|
+| [2026-12-15 00:00 UTC](20261215000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-14 12:00 UTC](20261214120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         0 |                          0 |
+| [2026-12-14 00:00 UTC](20261214000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-13 12:00 UTC](20261213120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-13 00:00 UTC](20261213000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-12 12:00 UTC](20261212120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-12 00:00 UTC](20261212000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-11 12:00 UTC](20261211120000/report/report.html) |                        2 | BERTRAND, KAANI                                      |                         1 |                          1 |
 | [2026-12-11 00:00 UTC](20261211000000/report/report.html) |                        2 | BERTRAND, KAANI                                      |                         0 |                          0 |
 | [2026-12-10 12:00 UTC](20261210120000/report/report.html) |                        2 | BERTRAND, KAANI                                      |                         1 |                          1 |
 | [2026-12-10 00:00 UTC](20261210000000/report/report.html) |                        2 | BERTRAND, KAANI                                      |                         1 |                          1 |
