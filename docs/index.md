@@ -7,6 +7,10 @@ This will grow up to be an informative greeting one day.
 
 | Forecast Time                                             |   Number of Named Storms | Storms                                               |   Number Affecting People |   Number Displacing People |
 |-----------------------------------------------------------|--------------------------|------------------------------------------------------|---------------------------|----------------------------|
+| [2026-12-17 00:00 UTC](20261217000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
+| [2026-12-16 12:00 UTC](20261216120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         0 |                          0 |
+| [2026-12-16 00:00 UTC](20261216000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         0 |                          0 |
+| [2026-12-15 12:00 UTC](20261215120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
 | [2026-12-15 00:00 UTC](20261215000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
 | [2026-12-14 12:00 UTC](20261214120000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         0 |                          0 |
 | [2026-12-14 00:00 UTC](20261214000000/report/report.html) |                        2 | BERTRAND, YANI                                       |                         1 |                          1 |
