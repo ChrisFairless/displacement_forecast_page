@@ -7,8 +7,12 @@ This will grow up to be an informative greeting one day.
 
 | Forecast Time                                             |   Number of Named Storms | Storms                                               |   Number Affecting People |   Number Displacing People |
 |-----------------------------------------------------------|--------------------------|------------------------------------------------------|---------------------------|----------------------------|
+| [2026-12-25 12:00 UTC](20261225120000/report/report.html) |                        1 | ZITA                                                 |                         0 |                          0 |
+| [2026-12-25 00:00 UTC](20261225000000/report/report.html) |                        1 | ZITA                                                 |                         0 |                          0 |
 | [2026-12-24 12:00 UTC](20261224120000/report/report.html) |                        1 | ZITA                                                 |                         0 |                          0 |
 | [2026-12-24 00:00 UTC](20261224000000/report/report.html) |                        1 | ZITA                                                 |                         1 |                          1 |
+| [2026-12-23 12:00 UTC](20261223120000/report/report.html) |                        1 | ZITA                                                 |                         1 |                          1 |
+| [2026-12-23 00:00 UTC](20261223000000/report/report.html) |                        1 | ZITA                                                 |                         1 |                          1 |
 | [2026-12-22 12:00 UTC](20261222120000/report/report.html) |                        1 | ZITA                                                 |                         1 |                          1 |
 | [2026-12-20 12:00 UTC](20261220120000/report/report.html) |                        1 | YANI                                                 |                         0 |                          0 |
 | [2026-12-20 00:00 UTC](20261220000000/report/report.html) |                        1 | YANI                                                 |                         1 |                          1 |
